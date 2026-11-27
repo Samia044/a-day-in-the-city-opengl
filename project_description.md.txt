@@ -1,0 +1,33 @@
+Project Description: A Day in the City
+
+Introduction:
+A Day in the City is a 2D computer graphics project developed using C++ and OpenGL. It represents a city environment and simulates how the city looks throughout different times of the day.
+
+How the Project Works:
+The project uses OpenGL graphics functions to draw different city objects, including buildings, roads, cars, traffic lights, pedestrians, birds, clouds, the sun, and the moon.
+
+Animation and time-based changes are used to move objects and create day, evening, and night scenes.
+
+Main Features:
+1. City environment with buildings and roads.
+2. Moving cars on the road.
+3. Traffic light simulation.
+4. A walking pedestrian.
+5. Moving birds and clouds.
+6. Sun and moon movement.
+7. Automatic day-to-night transition.
+8. Keyboard controls for animation.
+
+Technologies:
+- Programming Language: C++
+- Graphics Library: OpenGL
+- Utility Library: GLUT
+- IDE: Code::Blocks
+
+User Interaction:
+- SPACE: Pause or resume animation.
+- R: Restart the animation.
+- ESC: Close the program.
+
+Conclusion:
+This project demonstrates basic 2D computer graphics concepts, object movement, animation, and time-based scene transitions using OpenGL.
